@@ -1,0 +1,9 @@
+I just finished writing the initial draft of all 9 stories matching every ramen recipe. 
+It's incredible how much team work helps. There would be no way to finish all of this and then get to programming on my own. 
+Alex has been making steady progress on the game's coding. We have a simple way of dealing with the core features that we wanted, but some elements aren't going to be there in time for Sunday. No matter. We have the grounds of a game that can be easily extended later, and that's something to be proud of.
+I have yet to finish all the portraits for the characters, but it feels refreshing to stop writing. Actually, I'm still writing now, but it's not the same.
+I have to make sure we review what makes the game fun by testing at least one level completely. 
+I'm also a bit worried about the emotion star system I drafted this morning. Perhaps Alex is going to come up with something better, but I bet that's where players will complain the most. 
+That, and the fact that the game has no true "variability" to it. They choose one ramen, that's it.
+But it's way too complex for the time we have left before the game jam ends. That is, combining several ingredients together into different recipes, and having filler customers, and making it more like a true restaurant simulator... Very complex.
+On a side note, yesterday I started drafting up music for the game and it goes really, really well using beatbox. Such a God-given tool. Very fun. Surprises myself how much I like the music composing part, although I feel like I should at least know how to read musical notes... To explore later.
