@@ -8,8 +8,8 @@ I feel the need to separate the processes in the development of this project.
 3. Create mockups or frames of the game
 ### Marketer
 3.1 Test the idea's marketing viability or appeal with users early
-4. Coordinate the production of assets and the first code iteration of the gameplay
 ### Project Manager
+4. Coordinate the production of assets and the first code iteration of the gameplay
 5. Separate the code needed for the gameplay itself and the elements revolving around it in 
 a way that can become helpful for teamwork to happen
 ### Artist, programmer
