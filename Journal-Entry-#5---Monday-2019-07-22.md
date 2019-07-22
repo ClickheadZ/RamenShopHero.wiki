@@ -5,6 +5,7 @@ I feel the need to separate the processes in the development of this project.
 ### Designer
 1. Generate ideas
 2. Design gameplay around the idea
+2.1 Establish GDD and requirements
 3. Create mockups or frames of the game
 ### Marketer
 3.1 Test the idea's marketing viability or appeal with users early
