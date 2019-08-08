@@ -1,6 +1,6 @@
 Today I worked on the line art for the shop's background. I also dabbled in Adobe XD to create and test the user screen prototype. 
 
-I also saw that the problem was fixed indeed after pulling the game on my desktop, but I also realized that only level 1 works.
+I also saw that the problem was indeed fixed after pulling the game on my desktop, but I also realized that only level 1 works.
 
 Then I started working on the final GDD, following a few tests on the actual in-game gameplay (just going through each character's stories currently).
 
