@@ -1,5 +1,5 @@
 # Recap
-During this morning's sprint I reviewed what Alex worked on in Unity. 
+During this morning's sprint I reviewed what Alex worked on in Unity. I like the neat flow of random customers coming in and out of the scene, really cool. The scripts are pretty simple and intuitive, which is neat. I did not start thinking about scaling issues, but I don't think there should be any major problems we can't deal with -- there's a few couplings but it's not worrying yet. I'll have to talk with Alex regarding what we plan to add to the game and how this could affect how we proceed next.
 
 I appreciate see the simulator-like feel that an isometric view gives, but I still think we should have a circuit track camera following the protagonist around. 
 
